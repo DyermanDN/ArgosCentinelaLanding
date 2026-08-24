@@ -617,21 +617,21 @@
 .problem-card .pic{width:64px;height:64px;background:rgba(47,91,255,.07);color:var(--blue)}
 .problem-card .pic img{width:48px;height:48px;object-fit:contain}
 .module-icon img{position:relative;z-index:2;width:31px;height:31px;object-fit:contain}
-.product-showcase{position:relative;margin-top:72px;min-height:520px;overflow:hidden;background:#0b1537;border-radius:0;isolation:isolate}
-.product-showcase::after{content:"";position:absolute;z-index:0;inset:0;background:#f5f7fb;clip-path:polygon(0 58%,100% 38%,100% 100%,0 100%)}
+.product-showcase{position:relative;width:min(100%,1280px);aspect-ratio:1.83;margin:72px auto 0;overflow:hidden;background:#0b1537;border-radius:0;isolation:isolate}
+.product-showcase::after{content:"";position:absolute;z-index:0;inset:0;background:#f5f7fb;clip-path:polygon(0 37%,100% 18%,100% 100%,0 100%)}
 .product-screens{position:absolute;z-index:1;inset:0}
-.screen-desktop{position:absolute;top:34px;right:4%;width:72%;height:auto;border-radius:14px;box-shadow:0 28px 60px -26px rgba(18,32,76,.34)}
-.screen-mobile{position:absolute;z-index:2;left:5%;bottom:0;width:27%;height:auto;border-radius:18px;filter:drop-shadow(0 24px 24px rgba(18,32,76,.18))}
+.screen-desktop{position:absolute;top:5.2%;right:5%;width:68%;height:auto;border-radius:14px;box-shadow:0 28px 60px -26px rgba(18,32,76,.34)}
+.screen-mobile{position:absolute;z-index:2;left:4.5%;bottom:6%;width:25%;height:auto;border-radius:18px;filter:drop-shadow(0 24px 24px rgba(18,32,76,.18))}
 @media (max-width:980px){
-  .product-showcase{margin-top:48px;min-height:440px}
-  .screen-desktop{top:36px;right:2%;width:75%}
-  .screen-mobile{left:3%;width:29%}
+  .product-showcase{margin-top:48px}
+  .screen-desktop{top:5%;right:3%;width:70%}
+  .screen-mobile{left:3%;bottom:5%;width:26%}
 }
 @media (max-width:600px){
-  .product-showcase{min-height:330px;margin-inline:-10px}
-  .product-showcase::after{clip-path:polygon(0 60%,100% 48%,100% 100%,0 100%)}
-  .screen-desktop{top:36px;right:2%;width:80%;border-radius:8px}
-  .screen-mobile{left:2%;width:32%;border-radius:10px}
+  .product-showcase{aspect-ratio:1.42;margin-inline:-10px;width:calc(100% + 20px)}
+  .product-showcase::after{clip-path:polygon(0 40%,100% 26%,100% 100%,0 100%)}
+  .screen-desktop{top:8%;right:2%;width:77%;border-radius:8px}
+  .screen-mobile{left:2%;bottom:4%;width:30%;border-radius:10px}
 }
 .diff-visual.supplied-visual{min-height:0;overflow:visible;border:0;background:transparent;box-shadow:none}
 .diff-visual.supplied-visual::before,.diff-visual.supplied-visual::after{display:none}
