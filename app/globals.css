@@ -1095,7 +1095,7 @@
 }
 .screen-desktop{top:14%;right:4%;width:70%}
 .screen-mobile{left:3%;bottom:7%;width:25%}
-.modules{padding-top:96px}
+.modules{padding-top:96px;margin-top:-2px}
 
 @media (max-width:980px){
   .product-showcase{
