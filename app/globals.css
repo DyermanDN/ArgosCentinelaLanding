@@ -940,7 +940,7 @@
   display:grid;
   place-items:center;
   overflow:visible;
-  background:transparent!important;
+  background-color:transparent!important;
   box-shadow:none;
   font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;
   font-size:22px;
