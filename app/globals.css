@@ -1124,3 +1124,43 @@
   .screen-mobile{left:1%;bottom:7%;width:25%}
   .modules{padding-top:72px}
 }
+
+
+/* Separated floating product screens. */
+.screen-desktop{
+  top:18%;
+  right:3%;
+  width:66%;
+  animation:floatDesktopScreen 7.2s ease-in-out infinite;
+  will-change:transform;
+}
+.screen-mobile{
+  top:10%;
+  bottom:auto;
+  left:8%;
+  width:23%;
+  animation:floatMobileScreen 6.4s ease-in-out .7s infinite;
+  will-change:transform;
+}
+@keyframes floatDesktopScreen{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-11px)}
+}
+@keyframes floatMobileScreen{
+  0%,100%{transform:translateY(0) rotate(-.25deg)}
+  50%{transform:translateY(-15px) rotate(.25deg)}
+}
+
+@media (max-width:980px){
+  .screen-desktop{top:18%;right:4%;width:64%}
+  .screen-mobile{top:10%;bottom:auto;left:10.5%;width:22%}
+}
+
+@media (max-width:600px){
+  .screen-desktop{top:20%;right:1%;width:66%}
+  .screen-mobile{top:12%;bottom:auto;left:7%;width:26%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .screen-desktop,.screen-mobile{animation:none!important}
+}
