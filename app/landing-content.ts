@@ -30,7 +30,7 @@ export const landingMarkup = `<div class="cursor-glow" aria-hidden="true"></div>
       <p class="lead">RGOS Centinela valida documentación, controla accesos y 
 monitorea el cumplimiento normativo (SCTR, CAMO, 
 capacitaciones) de cada persona que entra a tus 
-instalaciones — en tiempo real y sin hojas de cálculo.asdasdas</p>
+instalaciones — en tiempo real y sin hojas de cálculo.</p>
       <div class="hero-actions">
         <a href="#demo" class="btn btn-primary">Solicitar una demo →</a>
         <a href="#funciona" class="btn btn-ghost">Ver cómo funciona</a>

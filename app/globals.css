@@ -1041,3 +1041,15 @@
 @media (max-width:600px){
   .badge-logo-img{width:70px}
 }
+
+
+/* Hero proportions aligned with the approved PDF. */
+@media (min-width:981px){
+  .hero{padding:80px 0 90px;min-height:720px}
+  .hero-grid{grid-template-columns:minmax(0,1.22fr) minmax(360px,.78fr);gap:44px}
+  .hero p.lead{max-width:610px;font-size:17px;line-height:1.55}
+  .hero-stats{flex-wrap:nowrap;gap:26px;margin-top:40px}
+  .hero-stat{min-width:0;padding-left:12px}
+  .hero-stat .num{font-size:28px;white-space:nowrap}
+  .hero-stat .label{font-size:12px;white-space:nowrap}
+}
