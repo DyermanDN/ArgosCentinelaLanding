@@ -27,7 +27,10 @@ export const landingMarkup = `<div class="cursor-glow" aria-hidden="true"></div>
     <div>
       <div class="eyebrow"><span class="dot"></span> SOFTWARE DE CONTROL DE CONTRATISTAS</div>
       <h1>El acceso de tus contratistas, <span class="accent">siempre verificado.</span></h1>
-      <p class="lead">ARGOS Centinela valida documentación, controla accesos y monitorea el cumplimiento normativo (SCTR, CAMO, capacitaciones) de cada persona que entra a tus instalaciones — en tiempo real y sin hojas de cálculo.</p>
+      <p class="lead">RGOS Centinela valida documentación, controla accesos y 
+monitorea el cumplimiento normativo (SCTR, CAMO, 
+capacitaciones) de cada persona que entra a tus 
+instalaciones — en tiempo real y sin hojas de cálculo.asdasdas</p>
       <div class="hero-actions">
         <a href="#demo" class="btn btn-primary">Solicitar una demo →</a>
         <a href="#funciona" class="btn btn-ghost">Ver cómo funciona</a>
@@ -38,12 +41,12 @@ export const landingMarkup = `<div class="cursor-glow" aria-hidden="true"></div>
           <div class="label">personas habilitadas</div>
         </div>
         <div class="hero-stat">
-          <div class="num"><span>3</span> empresas</div>
+          <div class="num"><span>4</span> empresas</div>
           <div class="label">líderes ya confían en ARGOS</div>
         </div>
         <div class="hero-stat">
           <div class="num"><span>100%</span></div>
-          <div class="label">trazabilidad documental</div>
+          <div class="label">trazabilidad documentada</div>
         </div>
       </div>
     </div>
@@ -213,7 +216,7 @@ export const landingMarkup = `<div class="cursor-glow" aria-hidden="true"></div>
         <div class="module-icon"><img src="/assets/module-kpi.png" alt="Indicadores KPI"></div>
         <h3>KPI's y dashboard personalizado</h3>
         <p>Visualiza en un solo panel cuántas personas están habilitadas, vencidas o pendientes de revisión.</p>
-        <span class="module-tag">Visibilidad</span>
+        <span class="module-tag">Cumplimiento</span>
       </div>
 
       <div class="module-card" data-reveal>
