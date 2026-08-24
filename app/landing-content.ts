@@ -406,6 +406,6 @@ instalaciones — en tiempo real y sin hojas de cálculo.</p>
         <p>Sábado: 8:00 - 12:00</p>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 Organización Iberoamericana de Seguridad — ARGOS Centinela</div>
+    <div class="footer-bottom">© 2026 Desarrollado por Brandkap — ARGOS Centinela</div>
   </div>
 </footer>`;
