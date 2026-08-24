@@ -1164,3 +1164,12 @@
 @media (prefers-reduced-motion:reduce){
   .screen-desktop,.screen-mobile{animation:none!important}
 }
+
+
+/* Hero label colors matching the approved reference. */
+.hero .eyebrow{
+  color:rgba(255,255,255,.82);
+  border-color:rgba(47,91,255,.88);
+  background:rgba(47,91,255,.045);
+  box-shadow:0 0 28px rgba(47,91,255,.07) inset,0 8px 30px -24px rgba(47,91,255,.95);
+}
